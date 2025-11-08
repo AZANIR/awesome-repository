@@ -1,0 +1,29 @@
+{
+  "name": "asom-repo",
+  "version": "1.0.0",
+  "description": "SOme desc",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "run:app": "node app.js",
+    "update:node": "npm i npm-check-updates && ncu --target minor -u && npm i"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AZANIR/awesome-repository.git"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript"
+  ],
+  "author": "Leo M",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AZANIR/awesome-repository/issues"
+  },
+  "homepage": "https://github.com/AZANIR/awesome-repository#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "npm-check-updates": "^19.1.2"
+  }
+}
